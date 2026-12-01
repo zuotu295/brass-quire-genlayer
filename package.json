@@ -1,0 +1,22 @@
+{
+  "name": "brass-quire",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests",
+    "live": "node scripts/live.mjs",
+    "verify:live": "node scripts/verify-live.mjs",
+    "build": "vite build --base=./",
+    "dev": "vite",
+    "export:locked": "node scripts/export-locked.mjs",
+    "verify:browser": "node scripts/verify-browser.mjs"
+  },
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "genlayer-js": "2.0.0",
+    "viem": "2.57.8"
+  },
+  "devDependencies": {
+    "vite": "8.3.5"
+  }
+}

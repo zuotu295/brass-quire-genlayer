@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "locked",
+    "editor": "0x8fa88B73E545D546C3285968305D342930fD8D98",
+    "operator": "0xCc2E7b8774b0e9eB2abE1db978B6D1572E57e8D9",
+    "reference": "browser-locked-mx4p8p7s",
+    "open": "https://explorer-studio.genlayer.com/tx/0x1d469208754f9c357996b72aede65ae3e809a56de0238449ef2f5c56c1e357bf",
+    "proof": "https://explorer-studio.genlayer.com/tx/0xe7c9600ecaac503be17cb0b1a228ce1db2ea0710717a32ae006d911858f575b4",
+    "lock": "https://explorer-studio.genlayer.com/tx/0x6ef5b87376be4b25db7778f3d67327a2c29375c4155591e48f07aa176fef335d"
+  },
+  {
+    "kind": "blocked",
+    "editor": "0x8fa88B73E545D546C3285968305D342930fD8D98",
+    "operator": "0xCc2E7b8774b0e9eB2abE1db978B6D1572E57e8D9",
+    "reference": "browser-blocked-mx4pbqe6",
+    "open": "https://explorer-studio.genlayer.com/tx/0x4164267461590a568824e55514a8a7b8bf3c46767a2c8e0164c07e19824a6529",
+    "proof": "https://explorer-studio.genlayer.com/tx/0x05333dfb229e96432359727cf28b0271226332c6b3069db8933ec92e0d1a0dbd"
+  }
+]

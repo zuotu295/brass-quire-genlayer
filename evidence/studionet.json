@@ -1,0 +1,445 @@
+{
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "sourceFile": "contracts/brass_quire.py",
+  "sourceSha256": "8e3b5f5aec2c334076f34def76ba9dd8a6fc12511741c44404bc94c6051ac22c",
+  "owner": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+  "delegate": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+  "steps": {
+    "deployment": {
+      "method": "deploy",
+      "args": [],
+      "sender": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x3e01491ef0e5e6006838a832d3694a2becbabff786fa2368a79b04cff734260a",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "address": "0xafF53D82c53e236a9b2774219FEE35C8255caa45",
+        "sourceVerified": true
+      },
+      "verified": true
+    },
+    "lightkeeper-issue-open": {
+      "method": "open_job",
+      "args": [
+        "lightkeeper-issue",
+        "0x65E4f370D1FfF5e3AeD367733A9D0a47Af0dA02d",
+        10,
+        "Self-cover saddle stitch. Bind on the left edge. Allow blanks immediately before the back cover."
+      ],
+      "sender": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x072877fc62f3eb80ce688a7ba33e7515f9e4738785ea819d011c10805e8acd88",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "brief": "Self-cover saddle stitch. Bind on the left edge. Allow blanks immediately before the back cover.",
+        "editor": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+        "operator": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+        "pages": 10,
+        "reference": "lightkeeper-issue",
+        "state": "OPEN"
+      },
+      "verified": true
+    },
+    "wrong-operator": {
+      "method": "proof",
+      "args": [
+        "0xEDf181aaeB9a7B13dBaB316ff4e01E6DC732387d",
+        "lightkeeper-issue"
+      ],
+      "sender": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+      "feeDeposit": "100000000000010352",
+      "expectedError": "OPERATOR_REQUIRED",
+      "hash": "0x9a6d3ad3912e098e72539720b8c5dd033f5ff8106ce298044b6d639148309246",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "{\"raw\":\"AU9QRVJBVE9SX1JFUVVJUkVE\",\"status\":\"rollback\",\"payload\":\"OPERATOR_REQUIRED\"}",
+      "readback": {
+        "brief": "Self-cover saddle stitch. Bind on the left edge. Allow blanks immediately before the back cover.",
+        "editor": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+        "operator": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+        "pages": 10,
+        "reference": "lightkeeper-issue",
+        "state": "OPEN"
+      },
+      "verified": true
+    },
+    "missing-record": {
+      "method": "proof",
+      "args": [
+        "0xEDf181aaeB9a7B13dBaB316ff4e01E6DC732387d",
+        "missing"
+      ],
+      "sender": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+      "feeDeposit": "100000000000010352",
+      "expectedError": "OPERATOR_REQUIRED",
+      "hash": "0x41967c690ddcc4a8bde06593cefbd24938963d48b96e7f2ab65f0851b3a20abe",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "{\"raw\":\"AU9QRVJBVE9SX1JFUVVJUkVE\",\"status\":\"rollback\",\"payload\":\"OPERATOR_REQUIRED\"}",
+      "readback": {
+        "brief": "Self-cover saddle stitch. Bind on the left edge. Allow blanks immediately before the back cover.",
+        "editor": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+        "operator": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+        "pages": 10,
+        "reference": "lightkeeper-issue",
+        "state": "OPEN"
+      },
+      "verified": true
+    },
+    "lightkeeper-issue-proof": {
+      "method": "proof",
+      "args": [
+        "0xEDf181aaeB9a7B13dBaB316ff4e01E6DC732387d",
+        "lightkeeper-issue"
+      ],
+      "sender": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x57379077eb79ff8e460ac4c280226b05bec6d3c7cc052270e1cef6ce9b461c6a",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "brief": "Self-cover saddle stitch. Bind on the left edge. Allow blanks immediately before the back cover.",
+        "editor": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+        "operator": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+        "pages": 10,
+        "reason": "LAYOUT_READY",
+        "reference": "lightkeeper-issue",
+        "rule": {
+          "binding": "left",
+          "blank": "allow",
+          "mode": "booklet"
+        },
+        "sheets": [
+          {
+            "back": [
+              2,
+              0
+            ],
+            "front": [
+              10,
+              1
+            ]
+          },
+          {
+            "back": [
+              4,
+              9
+            ],
+            "front": [
+              0,
+              3
+            ]
+          },
+          {
+            "back": [
+              6,
+              7
+            ],
+            "front": [
+              8,
+              5
+            ]
+          }
+        ],
+        "state": "PROOFED"
+      },
+      "verified": true
+    },
+    "lock": {
+      "method": "lock_job",
+      "args": [
+        "0xEDf181aaeB9a7B13dBaB316ff4e01E6DC732387d",
+        "lightkeeper-issue"
+      ],
+      "sender": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+      "feeDeposit": "100000000000010352",
+      "hash": "0xc21a4f17996453a31cee06a3182fe6809ef1b0b7d7210303ff4c3dda2ff6f1f1",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "brief": "Self-cover saddle stitch. Bind on the left edge. Allow blanks immediately before the back cover.",
+        "editor": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+        "operator": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+        "pages": 10,
+        "reason": "LAYOUT_READY",
+        "reference": "lightkeeper-issue",
+        "rule": {
+          "binding": "left",
+          "blank": "allow",
+          "mode": "booklet"
+        },
+        "sheets": [
+          {
+            "back": [
+              2,
+              0
+            ],
+            "front": [
+              10,
+              1
+            ]
+          },
+          {
+            "back": [
+              4,
+              9
+            ],
+            "front": [
+              0,
+              3
+            ]
+          },
+          {
+            "back": [
+              6,
+              7
+            ],
+            "front": [
+              8,
+              5
+            ]
+          }
+        ],
+        "state": "LOCKED"
+      },
+      "verified": true
+    },
+    "lightkeeper-issue-rejected-lock": {
+      "method": "lock_job",
+      "args": [
+        "0xEDf181aaeB9a7B13dBaB316ff4e01E6DC732387d",
+        "lightkeeper-issue"
+      ],
+      "sender": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+      "feeDeposit": "100000000000010352",
+      "expectedError": "JOB_NOT_PROOFED",
+      "hash": "0x62259cc5bf7267a1977efccfd5c767933c0451ddcdcc0370972727a645352fe1",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "{\"raw\":\"AUpPQl9OT1RfUFJPT0ZFRA==\",\"status\":\"rollback\",\"payload\":\"JOB_NOT_PROOFED\"}",
+      "readback": {
+        "brief": "Self-cover saddle stitch. Bind on the left edge. Allow blanks immediately before the back cover.",
+        "editor": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+        "operator": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+        "pages": 10,
+        "reason": "LAYOUT_READY",
+        "reference": "lightkeeper-issue",
+        "rule": {
+          "binding": "left",
+          "blank": "allow",
+          "mode": "booklet"
+        },
+        "sheets": [
+          {
+            "back": [
+              2,
+              0
+            ],
+            "front": [
+              10,
+              1
+            ]
+          },
+          {
+            "back": [
+              4,
+              9
+            ],
+            "front": [
+              0,
+              3
+            ]
+          },
+          {
+            "back": [
+              6,
+              7
+            ],
+            "front": [
+              8,
+              5
+            ]
+          }
+        ],
+        "state": "LOCKED"
+      },
+      "verified": true
+    },
+    "no-padding-open": {
+      "method": "open_job",
+      "args": [
+        "no-padding",
+        "0x65E4f370D1FfF5e3AeD367733A9D0a47Af0dA02d",
+        10,
+        "Self-cover saddle stitch. Bind on the left edge. Do not add blank pages anywhere."
+      ],
+      "sender": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x6b8e0b95d11a8a73e88676e166864bf89859275d1df58355518af998b891904f",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "brief": "Self-cover saddle stitch. Bind on the left edge. Do not add blank pages anywhere.",
+        "editor": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+        "operator": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+        "pages": 10,
+        "reference": "no-padding",
+        "state": "OPEN"
+      },
+      "verified": true
+    },
+    "no-padding-proof": {
+      "method": "proof",
+      "args": [
+        "0xEDf181aaeB9a7B13dBaB316ff4e01E6DC732387d",
+        "no-padding"
+      ],
+      "sender": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+      "feeDeposit": "100000000000010352",
+      "hash": "0xef78653164bdd57f12b605edd8f383daf1656b8ca81c1b89ff22234206d98dc8",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "brief": "Self-cover saddle stitch. Bind on the left edge. Do not add blank pages anywhere.",
+        "editor": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+        "operator": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+        "pages": 10,
+        "reason": "PADDING_FORBIDDEN",
+        "reference": "no-padding",
+        "rule": {
+          "binding": "left",
+          "blank": "forbid",
+          "mode": "booklet"
+        },
+        "sheets": [],
+        "state": "BLOCKED"
+      },
+      "verified": true
+    },
+    "no-padding-rejected-lock": {
+      "method": "lock_job",
+      "args": [
+        "0xEDf181aaeB9a7B13dBaB316ff4e01E6DC732387d",
+        "no-padding"
+      ],
+      "sender": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+      "feeDeposit": "100000000000010352",
+      "expectedError": "JOB_NOT_PROOFED",
+      "hash": "0xd6e2357f05cf8bde22cf1ef5ff96e669c3d5a1575ae0618bcb901423d9e1f7b1",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "{\"raw\":\"AUpPQl9OT1RfUFJPT0ZFRA==\",\"status\":\"rollback\",\"payload\":\"JOB_NOT_PROOFED\"}",
+      "readback": {
+        "brief": "Self-cover saddle stitch. Bind on the left edge. Do not add blank pages anywhere.",
+        "editor": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+        "operator": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+        "pages": 10,
+        "reason": "PADDING_FORBIDDEN",
+        "reference": "no-padding",
+        "rule": {
+          "binding": "left",
+          "blank": "forbid",
+          "mode": "booklet"
+        },
+        "sheets": [],
+        "state": "BLOCKED"
+      },
+      "verified": true
+    }
+  },
+  "faucet": {
+    "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d": "0x92540c9e2aa315fd163bd1d94b5dbe84e421eef7e5995f38aaa5328c4f6bf0d1",
+    "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d": "0x363fcbc9d85d710af283633742f3cfc4954d544504f33818eda2398b0ba5dc3f"
+  },
+  "address": "0xafF53D82c53e236a9b2774219FEE35C8255caa45",
+  "finalReadbacks": [
+    {
+      "method": "get_job",
+      "args": [
+        "0xEDf181aaeB9a7B13dBaB316ff4e01E6DC732387d",
+        "lightkeeper-issue"
+      ],
+      "snapshot": {
+        "brief": "Self-cover saddle stitch. Bind on the left edge. Allow blanks immediately before the back cover.",
+        "editor": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+        "operator": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+        "pages": 10,
+        "reason": "LAYOUT_READY",
+        "reference": "lightkeeper-issue",
+        "rule": {
+          "binding": "left",
+          "blank": "allow",
+          "mode": "booklet"
+        },
+        "sheets": [
+          {
+            "back": [
+              2,
+              0
+            ],
+            "front": [
+              10,
+              1
+            ]
+          },
+          {
+            "back": [
+              4,
+              9
+            ],
+            "front": [
+              0,
+              3
+            ]
+          },
+          {
+            "back": [
+              6,
+              7
+            ],
+            "front": [
+              8,
+              5
+            ]
+          }
+        ],
+        "state": "LOCKED"
+      }
+    },
+    {
+      "method": "get_job",
+      "args": [
+        "0xEDf181aaeB9a7B13dBaB316ff4e01E6DC732387d",
+        "no-padding"
+      ],
+      "snapshot": {
+        "brief": "Self-cover saddle stitch. Bind on the left edge. Do not add blank pages anywhere.",
+        "editor": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+        "operator": "0x65e4f370d1fff5e3aed367733a9d0a47af0da02d",
+        "pages": 10,
+        "reason": "PADDING_FORBIDDEN",
+        "reference": "no-padding",
+        "rule": {
+          "binding": "left",
+          "blank": "forbid",
+          "mode": "booklet"
+        },
+        "sheets": [],
+        "state": "BLOCKED"
+      }
+    }
+  ]
+}

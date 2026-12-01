@@ -1,0 +1,17 @@
+{
+  "address": "0xafF53D82c53e236a9b2774219FEE35C8255caa45",
+  "cases": [
+    {
+      "kind": "locked",
+      "editor": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+      "reference": "lightkeeper-issue",
+      "hash": "0xc21a4f17996453a31cee06a3182fe6809ef1b0b7d7210303ff4c3dda2ff6f1f1"
+    },
+    {
+      "kind": "blocked",
+      "editor": "0xedf181aaeb9a7b13dbab316ff4e01e6dc732387d",
+      "reference": "no-padding",
+      "hash": "0xef78653164bdd57f12b605edd8f383daf1656b8ca81c1b89ff22234206d98dc8"
+    }
+  ]
+}

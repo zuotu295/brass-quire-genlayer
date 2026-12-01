@@ -1,0 +1,2 @@
+8e3b5f5aec2c334076f34def76ba9dd8a6fc12511741c44404bc94c6051ac22c  contracts/brass_quire.py
+{"ok":true,"lint":{"ok":true,"passed":3},"validate":{"ok":true,"contract":"BrassQuire","methods":4,"view_methods":1,"write_methods":3,"ctor_params":0}}
