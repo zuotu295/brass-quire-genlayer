@@ -30,3 +30,48 @@ jobs:
         run: npm test
       - name: Build frontend
         run: npm run build
+
+      - name: Preserve verified production build
+        uses: actions/upload-artifact@v4
+        with:
+          name: brass-quire-dist
+          path: dist
+          if-no-files-found: error
+          retention-days: 7
+
+  deploy:
+    name: Publish verified GitHub Pages build
+    needs: quality
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.actor == 'zuotu295'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - name: Check out published branch
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          fetch-depth: 0
+
+      - name: Download verified production build
+        uses: actions/download-artifact@v4
+        with:
+          name: brass-quire-dist
+          path: dist
+
+      - name: Publish to GitHub Pages branch
+        run: |
+          rm -rf assets index.html .nojekyll
+          cp -R dist/. .
+          rm -rf dist
+          touch .nojekyll
+          git config user.name "zuotu295"
+          git config user.email "345997853+zuotu295@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Production build is unchanged."
+            exit 0
+          fi
+          git commit -m "Publish Brass Quire production build"
+          git push origin HEAD:gh-pages
