@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#22201d">
+<title>Brass Quire — Booklet proofing</title>
+<meta name="description" content="Approve a shared print order and generate saddle-stitch sheet maps on GenLayer.">
+  <script type="module" crossorigin src="./assets/index-wlGZ9vG3.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BtA4mlH3.css">
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="./"><span class="mark" aria-hidden="true">BQ</span> Brass Quire</a>
+  <button id="wallet">Connect Wallet</button>
+</header>
+<main>
+  <section class="hero">
+    <div class="frame hero-inner">
+      <p class="eyebrow">THE BOOKLET PROOFING ROOM</p>
+      <h1>Before the<br>press rolls.</h1>
+      <p>Turn a print brief into a shared sheet map. See where every page lands before the operator locks the job.</p>
+      <div class="actions"><a class="button brass" href="#bench">Open proofing bench ↓</a><button id="start" class="glass">Open a print job</button></div>
+    </div>
+  </section>
+  <section class="frame bench" id="bench">
+    <div class="bench-head"><div><p class="eyebrow">IMPOSITION BENCH</p><h2>The sheet proof</h2></div><span class="network"><i></i> Stable Studionet</span></div>
+    <div class="samples" aria-label="Open sample records"><button id="sample-locked">Locked sample</button><button id="sample-blocked">Blocked sample</button><button id="lookup">Find a job</button></div>
+    <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+    <div class="workbench">
+      <section class="machine" aria-label="Interactive sheet preview">
+        <div class="machine-top"><span>FOLD AXIS</span><span id="position">NO SHEET LOADED</span></div>
+        <div class="sheet" id="sheet"><p>Open a job to inspect its sheets.</p></div>
+        <div id="sheet-controls" class="sheet-controls" hidden>
+          <button id="prev" aria-label="Previous sheet">←</button>
+          <button id="flip">Flip to back</button>
+          <button id="next" aria-label="Next sheet">→</button>
+        </div>
+      </section>
+      <section id="details" class="details" aria-label="Print job details">
+        <h3>Job docket</h3><p>Choose a chain example or find a job by editor address and reference.</p>
+      </section>
+    </div>
+  </section>
+</main>
+<footer class="frame"><span>Brass Quire</span><a href="https://github.com/zuotu295/brass-quire-genlayer">Source and verification ↗</a></footer>
+<dialog id="dialog" aria-labelledby="dialog-title"><div class="dialog-title"><h2 id="dialog-title"></h2><button id="close" type="button" aria-label="Close">×</button></div><div id="dialog-body"></div></dialog>
+</body>
+</html>
