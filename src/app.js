@@ -215,19 +215,25 @@ function confirm(method, args, job, title) {
       const receipt = await wallet.reader.waitForTransactionReceipt({ hash, status: "FINALIZED", interval: 4000, retries: 100 });
       if (![7, "FINALIZED"].includes(receipt.status) && receipt.status_name !== "FINALIZED")
         throw Error("Transaction finalization could not be confirmed.");
+      if (receipt.result_name !== "MAJORITY_AGREE") {
+        feedback("Finalized · consensus not accepted (" + (receipt.result_name || "unknown") +
+          "). Read the latest state before retrying.", hash);
+        return;
+      }
       const receipts = [receipt.consensus_data?.leader_receipt].flat();
       const leader = receipts.find(item => item?.mode === "leader") ?? receipts[0];
       if (leader?.execution_result !== "SUCCESS") {
         needsReadback.delete(job.editor.toLowerCase() + ":" + job.reference);
         const code = leader?.result?.payload?.readable ?? leader?.result?.payload;
-        feedback("Finalized · execution failed. " + (reasons[code] || "Inspect the transaction for its reason."), hash);
+        feedback("Finalized · MAJORITY_AGREE · execution failed. " +
+          (reasons[code] || "Inspect the transaction for its reason."), hash);
         return;
       }
       finalizedSuccess = true;
-      feedback("Finalized · success. Reading chain state…", hash);
+      feedback("Finalized · MAJORITY_AGREE · execution success. Reading chain state…", hash);
       const loaded = await load(job.editor, job.reference, true);
-      feedback(loaded ? "Finalized · success. Chain state refreshed." :
-        "Finalized · success. Readback failed. Use Find a job to reload; do not submit again.", hash);
+      feedback(loaded ? "Finalized · MAJORITY_AGREE · success. Chain state refreshed." :
+        "Finalized · MAJORITY_AGREE · success. Readback failed. Use Find a job to reload; do not submit again.", hash);
     } catch(error) {
       const message = finalizedSuccess ? "Execution succeeded. Reload the latest state."
         : hash ? "Outcome unconfirmed. Check the transaction before trying again."
